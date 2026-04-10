@@ -1,0 +1,13 @@
+{
+  "model_type": "sklearn-pipeline",
+  "task": "token-classification",
+  "labels": [
+    "O",
+    "NAME",
+    "EMAIL",
+    "PHONE",
+    "SSN"
+  ],
+  "features": "dict-vectorizer",
+  "training_accuracy": 1.0
+}
